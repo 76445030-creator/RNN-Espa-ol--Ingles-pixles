@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infografía - El Misterio del Bosque</title>
+  <style>
+    body {
+      font-family: 'Press Start 2P', cursive;
+      background-color: #111;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    h1 {
+      background-color: #ff0066;
+      padding: 20px;
+      font-size: 22px;
+      color: #fff;
+      border-bottom: 4px solid #fff;
+    }
+
+    .section {
+      border: 3px solid #000;
+      padding: 20px;
+      margin: 10px;
+      border-radius: 0;
+      font-size: 14px;
+      line-height: 1.6;
+      color: #000;
+    }
+
+    .integrantes { background-color: #ffcc00; }
+    .raw { background-color: #00ffff; }
+    .segmentacion { background-color: #ff6666; }
+    .tokenizacion { background-color: #66ff66; }
+    .lematizacion { background-color: #9999ff; }
+    .pos { background-color: #ff99cc; }
+    .stopwords { background-color: #ff9966; }
+
+    h2 {
+      background-color: #000;
+      color: #fff;
+      padding: 5px;
+      display: inline-block;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin: 10px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Proyecto: El Misterio del Bosque</h1>
+
+  <div class="section integrantes">
+    <h2>INTEGRANTES</h2>
+    <p>Huacho Criollo Grimaldo</p>
+    <p>Huanca Palomino Jose Yohel</p>
+    <p>Paiva Paredes Hirving Rodrigo</p>
+    <p>Condori Umpire Aldair Fabricio</p>
+  </div>
+
+  <div class="section raw">
+    <h2>Raw Data</h2>
+    <p>La serie El misterio del bosque logró una fama mundial que Netflix no imaginaba. 
+       A pesar de su gran éxito, una parte del público se quejó por una escena del cuarto capítulo. 
+       Por ello, la plataforma reaccionó pronto y decidió hacer algunos cambios en su equipo.</p>
+  </div>
+
+  <div class="section segmentacion">
+    <h2>Segmentación en Frases</h2>
+    <p>1. El misterio del bosque logró una fama mundial que Netflix no imaginaba.</p>
+    <p>2. Una parte del público se quejó por una escena del cuarto capítulo.</p>
+    <p>3. Por ello, la plataforma reaccionó pronto y decidió hacer algunos cambios en su equipo.</p>
+  </div>
+
+  <div class="section tokenizacion">
+    <h2>Tokenización</h2>
+    <p>| la | serie | el | misterio | del | bosque | logró | una | fama | mundial | que | netflix | no | imaginaba | . |</p>
+    <p>| a | pesar | de | su | gran | éxito | una | parte | del | público | se | quejó | por | una | escena | del | cuarto | capítulo | . |</p>
+  </div>
+
+  <div class="section lematizacion">
+    <h2>Lematización</h2>
+    <p>| el | serie | misterio | bosque | lograr | fama | mundial | netflix | imaginar |</p>
+    <p>| pesar | gran | éxito | parte | público | quejar | escena | cuarto | capítulo |</p>
+  </div>
+
+  <div class="section pos">
+    <h2>POS Tagging</h2>
+    <p>| La (DET) | serie (NOUN) | misterio (NOUN) | bosque (NOUN) | logró (VERB) | fama (NOUN) | mundial (ADJ) | Netflix (PROPN) | imaginaba (VERB) |</p>
+  </div>
+
+  <div class="section stopwords">
+    <h2>Quitar Stopwords</h2>
+    <p>| serie | misterio | bosque | logró | fama | mundial | netflix | imaginaba | éxito | público | quejó | escena | capítulo | plataforma | reaccionó | cambios | equipo |</p>
+  </div>
+
+</body>
+</html>
